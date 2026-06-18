@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Korzinka ilovasi — tez, xavfsiz va qulay oziq-ovqat yetkazib berish ilovasi. Yuklab oling va buyurtma bering." />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Korzinka — Install the App</title>
+</head>
+<body>
+  <main class="layout" role="main">
+    <header class="header" aria-hidden="false">
+      <div class="logo">Korzinka</div>
+    </header>
+
+    <section class="hero" aria-label="Hero">
+      <div class="hero-inner">
+        <p class="sub">Xaridlarga 90% gacha chegirmalar olish uchun ilovamizni oʻrnating</p>
+        <button id="downloadBtn" class="btn-download" aria-label="Download the app">O'rnatish</button>
+        <figure class="phone-mock" aria-hidden="true">
+          <img src="product1.png" alt="" class="phone-img" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="features" aria-label="Features">
+      <h2 class="section-title">Why users love it</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="icon">⚡</div>
+          <h3>Tez ishlash</h3>
+          <p>Mobil tarmoqlar uchun optimallashtirilgan tezkor qidiruv va to'lov.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon">🔒</div>
+          <h3>Xavfsiz kirish</h3>
+          <p>Shifrlangan to'lovlar va xotirjamlik uchun hisobni himoya qilish..</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon">👌</div>
+          <h3>Foydalanish oson</h3>
+          <p>Intuitiv interfeys, shuning uchun siz bir necha marta bosish orqali buyurtma berishingiz mumkin.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="screens" aria-label="Screenshots">
+      <h2 class="section-title">Screenshots</h2>
+      <div id="gallery" class="gallery" tabindex="0" aria-roledescription="carousel">
+        <div class="slide"><img src="product1.png" alt="Screenshot 1" loading="lazy"></div>
+        <div class="slide"><img src="product2.png" alt="Screenshot 2" loading="lazy"></div>
+        <div class="slide"><img src="product1.png" alt="Screenshot 3" loading="lazy"></div>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </section>
+
+    <section class="benefits" aria-label="Benefits">
+      <h2 class="section-title">Benefits</h2>
+      <div class="benefit-grid">
+        <div class="benefit">
+          <div class="check">✔</div>
+          <div>
+            <h4>Vaqtni tejang</h4>
+            <p>Bir marta bosish bilan tartibni oʻzgartirish va aqlli takliflar.</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <div class="check">✔</div>
+          <div>
+            <h4>Eng yaxshi narxlar</h4>
+            <p>Mahalliy takliflar va eksklyuziv ilovalar chegirmalari.</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <div class="check">✔</div>
+          <div>
+            <h4>Ishonchli yetkazib berish</h4>
+            <p>Kuzatiladigan buyurtmalar va ishonchli kurerlar..</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" aria-label="FAQ">
+      <h2 class="section-title">FAQ</h2>
+      <div class="accordion" id="faq">
+        <button class="acc-item" aria-expanded="false">
+          <span>Ilovani qanday yuklab olsam bo'ladi?</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-panel">Yuqoridagi "Yuklab olish" tugmasini bosing yoki ilovani oʻrnatish uchun havolamizga tashrif buyuring.</div>
+
+        <button class="acc-item" aria-expanded="false">
+          <span>Mening to'lov ma'lumotlarim xavfsizmi?</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-panel">Ha — biz sanoat standartidagi shifrlash va xavfsiz toʻlov provayderlaridan foydalanamiz.</div>
+
+        <button class="acc-item" aria-expanded="false">
+          <span>Mening hududimda yetkazib berasizmi?</span>
+          <span class="acc-icon">+</span>
+        </button>
+        <div class="acc-panel">Ha.</div>
+      </div>
+    </section>
+
+    <footer class="footer" role="contentinfo">
+      <div class="legal">
+        <a href="/privacy" rel="noopener">Privacy Policy</a>
+        <a href="/terms" rel="noopener">Terms of Service</a>
+      </div>
+      <div class="contact">Contact: <a href="mailto:support@korzinka.uz">support@korzinka.uz</a></div>
+      <div class="copyright">© <span id="year"></span> Korzinka</div>
+    </footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
